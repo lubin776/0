@@ -70,7 +70,7 @@ wsycj|采集|type: 1|api: https://api.wsyzy.net/api.php/provide/vod
 量子资源|🌼量子┃影视🌼|type: 1|api: https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8
 虎牙|🌼虎牙┃采集🌼|type: 1|api: https://www.huyaapi.com/api.php/provide/vod/from/hym3u8
 如意资源|🌼如意┃影视🌼|type: 1|api: http://cj.rycjapi.com/api.php/provide/vod
-电影天堂|☀天堂🔹采集|type: 1|api: http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json/?ac=list
+电影天堂|🌼电影┃天堂🌼|type: 1|api: https://caiji.dyttzyapi.com/api.php/provide/vod
 金鹰资源|🌼金鹰┃资源🌼|type: 1|api: https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json
 pt|移动｜星源|type: 1|api: https://xy.183933.xyz/php/pt.php/provide/vod/
 kuwo|酷我｜音乐|type: 1|api: https://xy.183933.xyz/php/kuwo.php/provide/vod
