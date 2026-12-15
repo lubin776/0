@@ -2,20 +2,18 @@
 #EXTINF:-1 tvg-name="👖裤佬体育直播[备]",👖裤佬体育直播[备]
 #EXTM3U
 # 大米直播 - 实时全线路源
-# 北京时间: 2026/12/14 16:23:51
-# 当前直播场次: 3 场
+# 北京时间: 2026/12/15 22:31:05
+# 当前直播场次: 4 场
 
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
 https://tymov2.a.kwimgs.com/upic/2026/08/15/09/BMjAyNjA4MTUwOTE2MzRfNDI0MDI5NTBfMjA1NjA5Mjg4OTg3XzFfMw==_b_B664d90218f70be73e07dd3cf02d473f1.mp4
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="女足协杯" tvg-name="[15:00] 辽宁沈北禾丰女足 VS 长春大众卓越女足 (高清K)",[15:00] 辽宁沈北禾丰女足 VS 长春大众卓越女足 (高清K)
-https://hello.ooo0ooo.top/live/4679195.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="女足协杯" tvg-name="[15:00] 辽宁沈北禾丰女足 VS 长春大众卓越女足 (高清B)",[15:00] 辽宁沈北禾丰女足 VS 长春大众卓越女足 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4679195.m3u8?txSecret=3e864d218fdf7b49cc19e9e4cea7f2e4&txTime=6B20F8A8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼甲" tvg-name="[16:30] 培斯塔坦格朗 VS 巴杨卡拉泗水联 (高清K)",[16:30] 培斯塔坦格朗 VS 巴杨卡拉泗水联 (高清K)
-https://hello.ooo0ooo.top/live/4614458.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼甲" tvg-name="[16:30] 培斯塔坦格朗 VS 巴杨卡拉泗水联 (高清B)",[16:30] 培斯塔坦格朗 VS 巴杨卡拉泗水联 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4614458.m3u8?txSecret=1556c5abcef743510ad4ea37db959ee8&txTime=6B20F8A8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼甲" tvg-name="[16:30] 永亚卡达 VS 阿雷马 (高清K)",[16:30] 永亚卡达 VS 阿雷马 (高清K)
-https://hello.ooo0ooo.top/live/4614459.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼甲" tvg-name="[16:30] 永亚卡达 VS 阿雷马 (高清B)",[16:30] 永亚卡达 VS 阿雷马 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4614459.m3u8?txSecret=e1318fd1ccdf4f27de728b5b59e12a23&txTime=6B20F8A8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡U23" tvg-name="[22:00] 本菲卡U23 VS 波尔蒂芒人U23 (高清K)",[22:00] 本菲卡U23 VS 波尔蒂芒人U23 (高清K)
+https://hello.ooo0ooo.top/live/4609555.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡U23" tvg-name="[22:00] 本菲卡U23 VS 波尔蒂芒人U23 (高清B)",[22:00] 本菲卡U23 VS 波尔蒂芒人U23 (高清B)
+https://pul-tenm.gkykp.com/live/sd-1-4609555.m3u8?txSecret=19c81dd4a49cfda2b86b893083a632b5&txTime=6B22A068
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="意青联甲" tvg-name="[21:00] 蒙扎U20 VS 恩波利青年队 (高清K)",[21:00] 蒙扎U20 VS 恩波利青年队 (高清K)
+https://hello.ooo0ooo.top/live/4570786.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印度甲" tvg-name="[21:00] 纳加兰 VS 斯雷尼迪FC (高清K)",[21:00] 纳加兰 VS 斯雷尼迪FC (高清K)
+https://hello.ooo0ooo.top/live/4660113.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印度甲" tvg-name="[21:00] 纳加兰 VS 斯雷尼迪FC (高清B)",[21:00] 纳加兰 VS 斯雷尼迪FC (高清B)
+https://pul-tenm.gkykp.com/live/sd-1-4660113.m3u8?txSecret=05ebc49527bdae682189af6d92578142&txTime=6B22A068
