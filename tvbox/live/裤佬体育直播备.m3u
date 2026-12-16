@@ -2,18 +2,22 @@
 #EXTINF:-1 tvg-name="👖裤佬体育直播[备]",👖裤佬体育直播[备]
 #EXTM3U
 # 大米直播 - 实时全线路源
-# 北京时间: 2026/12/15 22:31:05
+# 北京时间: 2026/12/16 16:52:04
 # 当前直播场次: 4 场
 
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
 https://tymov2.a.kwimgs.com/upic/2026/08/15/09/BMjAyNjA4MTUwOTE2MzRfNDI0MDI5NTBfMjA1NjA5Mjg4OTg3XzFfMw==_b_B664d90218f70be73e07dd3cf02d473f1.mp4
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡U23" tvg-name="[22:00] 本菲卡U23 VS 波尔蒂芒人U23 (高清K)",[22:00] 本菲卡U23 VS 波尔蒂芒人U23 (高清K)
-https://hello.ooo0ooo.top/live/4609555.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡U23" tvg-name="[22:00] 本菲卡U23 VS 波尔蒂芒人U23 (高清B)",[22:00] 本菲卡U23 VS 波尔蒂芒人U23 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4609555.m3u8?txSecret=19c81dd4a49cfda2b86b893083a632b5&txTime=6B22A068
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="意青联甲" tvg-name="[21:00] 蒙扎U20 VS 恩波利青年队 (高清K)",[21:00] 蒙扎U20 VS 恩波利青年队 (高清K)
-https://hello.ooo0ooo.top/live/4570786.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印度甲" tvg-name="[21:00] 纳加兰 VS 斯雷尼迪FC (高清K)",[21:00] 纳加兰 VS 斯雷尼迪FC (高清K)
-https://hello.ooo0ooo.top/live/4660113.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印度甲" tvg-name="[21:00] 纳加兰 VS 斯雷尼迪FC (高清B)",[21:00] 纳加兰 VS 斯雷尼迪FC (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4660113.m3u8?txSecret=05ebc49527bdae682189af6d92578142&txTime=6B22A068
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="韩国篮球发展联盟" tvg-name="[14:00] 首尔三星雷电二队 VS 大邱石油公社飞马二队 (高清K)",[14:00] 首尔三星雷电二队 VS 大邱石油公社飞马二队 (高清K)
+https://hello.ooo0ooo.top/live/3964485.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼丙级联赛" tvg-name="[16:00] 普尔斯邦加 VS 格勒斯克联 (高清K)",[16:00] 普尔斯邦加 VS 格勒斯克联 (高清K)
+https://hello.ooo0ooo.top/live/4679871.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼丙级联赛" tvg-name="[16:00] 普尔斯邦加 VS 格勒斯克联 (高清B)",[16:00] 普尔斯邦加 VS 格勒斯克联 (高清B)
+https://pul-tenm.gkykp.com/live/sd-1-4679871.m3u8?txSecret=ef7f203f0bcf2cd049d0a25333e5d05b&txTime=6B23A238
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼丙级联赛" tvg-name="[16:00] 佩拉维 VS 班图尔 (高清K)",[16:00] 佩拉维 VS 班图尔 (高清K)
+https://hello.ooo0ooo.top/live/4679874.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼丙级联赛" tvg-name="[16:00] 佩拉维 VS 班图尔 (高清B)",[16:00] 佩拉维 VS 班图尔 (高清B)
+https://pul-tenm.gkykp.com/live/sd-1-4679874.m3u8?txSecret=76a68eb2e7f6874e950fe2c783720fdd&txTime=6B23A238
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼甲" tvg-name="[16:30] 佩西加雅加达 VS 马都拉联 (高清K)",[16:30] 佩西加雅加达 VS 马都拉联 (高清K)
+https://hello.ooo0ooo.top/live/4614462.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="印尼甲" tvg-name="[16:30] 佩西加雅加达 VS 马都拉联 (高清B)",[16:30] 佩西加雅加达 VS 马都拉联 (高清B)
+https://pul-tenm.gkykp.com/live/sd-1-4614462.m3u8?txSecret=cf8d53101866f2e0081bdf017df42a6e&txTime=6B23A238
