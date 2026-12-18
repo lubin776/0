@@ -2,22 +2,36 @@
 #EXTINF:-1 tvg-name="👖裤佬体育直播[备]",👖裤佬体育直播[备]
 #EXTM3U
 # 大米直播 - 实时全线路源
-# 北京时间: 2026/12/18 06:37:34
-# 当前直播场次: 3 场
+# 北京时间: 2026/12/19 06:32:48
+# 当前直播场次: 13 场
 
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
 https://tymov2.a.kwimgs.com/upic/2026/08/15/09/BMjAyNjA4MTUwOTE2MzRfNDI0MDI5NTBfMjA1NjA5Mjg4OTg3XzFfMw==_b_B664d90218f70be73e07dd3cf02d473f1.mp4
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="巴西甲" tvg-name="[06:30] 尤尼奥科林蒂安 VS 圣荷塞 (高清K)",[06:30] 尤尼奥科林蒂安 VS 圣荷塞 (高清K)
-https://hello.ooo0ooo.top/live/3939794.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="巴西甲" tvg-name="[06:30] 尤尼奥科林蒂安 VS 圣荷塞 (高清B)",[06:30] 尤尼奥科林蒂安 VS 圣荷塞 (高清B)
-https://pul-tenm.gkykp.com/live/sd-2-3939794.m3u8?txSecret=7bc1858396411ddc52a4c4ec7b3a44c6&txTime=6B25B551
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡杯" tvg-name="[04:45] 本菲卡 VS 通德拉 (高清K)",[04:45] 本菲卡 VS 通德拉 (高清K)
-https://hello.ooo0ooo.top/live/4671952.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡杯" tvg-name="[04:45] 本菲卡 VS 通德拉 (CCTV)",[04:45] 本菲卡 VS 通德拉 (CCTV)
-https://hello.ooo0ooo.top/play/4671952.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="葡杯" tvg-name="[04:45] 本菲卡 VS 通德拉 (高清B)",[04:45] 本菲卡 VS 通德拉 (高清B)
-https://pul-tenm.gkykp.com/live/sd-1-4671952.m3u8?txSecret=ed7d7e2ea912b7eae8d99c8cd64259d7&txTime=6B25B551
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="乌拉圭篮球联赛" tvg-name="[06:15] 乌伦代大学 VS 禾巴卡马卡比 (高清K)",[06:15] 乌伦代大学 VS 禾巴卡马卡比 (高清K)
-https://hello.ooo0ooo.top/live/3964096.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="乌拉圭篮球联赛" tvg-name="[06:15] 乌伦代大学 VS 禾巴卡马卡比 (高清B)",[06:15] 乌伦代大学 VS 禾巴卡马卡比 (高清B)
-https://pul-tenm.gkykp.com/live/sd-2-3964096.m3u8?txSecret=8acac230a35c6db49b6adda5a7c15cce&txTime=6B25B551
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="巴西甲" tvg-name="[06:00] 米纳斯 VS 摩日达斯克鲁济斯 (高清K)",[06:00] 米纳斯 VS 摩日达斯克鲁济斯 (高清K)
+https://hello.ooo0ooo.top/live/3939696.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="巴西甲" tvg-name="[06:00] 米纳斯 VS 摩日达斯克鲁济斯 (高清B)",[06:00] 米纳斯 VS 摩日达斯克鲁济斯 (高清B)
+https://pul-tenm.gkykp.com/live/sd-2-3939696.m3u8?txSecret=1f345604ea0e9759ab9f1f87c6be69b5&txTime=6B2705E1
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="巴西甲" tvg-name="[06:30] 巴乌鲁 VS 福塔雷萨 (高清K)",[06:30] 巴乌鲁 VS 福塔雷萨 (高清K)
+https://hello.ooo0ooo.top/live/3939726.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="巴西甲" tvg-name="[06:30] 弗兰萨 VS 乌法兹萨 (高清K)",[06:30] 弗兰萨 VS 乌法兹萨 (高清K)
+https://hello.ooo0ooo.top/live/3939740.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="巴西甲" tvg-name="[06:30] 弗兰萨 VS 乌法兹萨 (高清B)",[06:30] 弗兰萨 VS 乌法兹萨 (高清B)
+https://pul-tenm.gkykp.com/live/sd-2-3939740.m3u8?txSecret=b47655ec913edbc69179098011d4b731&txTime=6B2705E1
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="法国篮球乙级联赛" tvg-name="[03:30] 勒瓦卢瓦大都会篮球俱乐部 VS 图伦 (高清K)",[03:30] 勒瓦卢瓦大都会篮球俱乐部 VS 图伦 (高清K)
+https://hello.ooo0ooo.top/live/3937690.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="法国篮球乙级联赛" tvg-name="[03:30] 昂蒂布鲨鱼 VS 圣查蒙德 (高清K)",[03:30] 昂蒂布鲨鱼 VS 圣查蒙德 (高清K)
+https://hello.ooo0ooo.top/live/3937731.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="意大利丙级联赛" tvg-name="[03:30] 格罗瑟托 VS 福尔利 (高清K)",[03:30] 格罗瑟托 VS 福尔利 (高清K)
+https://hello.ooo0ooo.top/live/4604855.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="意大利丙级联赛" tvg-name="[03:30] 圣贝内德托 VS 奥斯提亚马尔 (高清K)",[03:30] 圣贝内德托 VS 奥斯提亚马尔 (高清K)
+https://hello.ooo0ooo.top/live/4604861.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="意大利丙级联赛" tvg-name="[03:30] 阿尔塔穆拉 VS 萨勒尼塔纳 (高清K)",[03:30] 阿尔塔穆拉 VS 萨勒尼塔纳 (高清K)
+https://hello.ooo0ooo.top/live/4605234.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="意大利丙级联赛" tvg-name="[03:30] 摩诺波利 1966 VS 皮切尔诺 (高清K)",[03:30] 摩诺波利 1966 VS 皮切尔诺 (高清K)
+https://hello.ooo0ooo.top/live/4605241.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="意大利丙级联赛" tvg-name="[03:30] 斯卡法塔森 1922 VS AC 萨沃亚 1908 (高清K)",[03:30] 斯卡法塔森 1922 VS AC 萨沃亚 1908 (高清K)
+https://hello.ooo0ooo.top/live/4605242.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="BNXT联赛" tvg-name="[03:30] 蒙斯海纳特 VS 布鲁塞尔 (高清K)",[03:30] 蒙斯海纳特 VS 布鲁塞尔 (高清K)
+https://hello.ooo0ooo.top/live/3930123.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="BNXT联赛" tvg-name="[03:30] 林堡联 VS 奥斯坦德 (高清K)",[03:30] 林堡联 VS 奥斯坦德 (高清K)
+https://hello.ooo0ooo.top/live/3930161.m3u8
