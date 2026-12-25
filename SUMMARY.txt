@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261225_051117
+TVBox 接口抓取报告  20261226_051226
 ==============================================================
 
 [幸福年年] okhttp/3.15
@@ -126,7 +126,7 @@ TVBox 接口抓取报告  20261225_051117
   文件: tvbox/摸鱼6线.json
   成功URL: http://fish.y456y.com
 
-[南风] okhttp/4.9.3
+[南风] okhttp/3.15
   状态: JSON
   文件: tvbox/南风.json
   成功URL: https://ghproxy.monkeyray.net/raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json
@@ -166,10 +166,10 @@ TVBox 接口抓取报告  20261225_051117
   文件: tvbox/香雅情.json
   成功URL: https://play.iptv365.org/香雅情/api.json
 
-[老张] okhttp/3.15
-  状态: JSON
-  文件: tvbox/老张.json
-  成功URL: https://zhangqun1818.serv00.net/zq/api.json
+[老张] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [挺好] okhttp/3.15
   状态: JSON
@@ -211,10 +211,10 @@ TVBox 接口抓取报告  20261225_051117
   文件: tvbox/分享者.json
   成功URL: http://hucongrong.web3v.work/风水/fxz/fxz.json
 
-[传说] okhttp/3.15
-  状态: TEXT
-  文件: tvbox/传说.json
-  成功URL: http://tjf1100.serv00.net
+[传说] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [俊宇] 
   状态: FAILED
