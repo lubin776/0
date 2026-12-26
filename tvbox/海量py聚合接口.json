@@ -1424,6 +1424,24 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "短剧搜",
+      "name": "短剧搜",
+      "type": 3,
+      "api": "https://meow.668yun.top/c/ngxlqOPlzeGo/短剧搜.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "Emby",
+      "name": "Emby",
+      "type": 3,
+      "api": "https://meow.668yun.top/api/s/l43GNls2iZsvr6em51X5xr66DTRrhdZJ/Emby4K.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "parses": [
