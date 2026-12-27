@@ -2,20 +2,14 @@
 #EXTINF:-1 tvg-name="👖裤佬体育直播[备]",👖裤佬体育直播[备]
 #EXTM3U
 # 大米直播 - 实时全线路源
-# 北京时间: 2026/12/27 06:33:26
-# 当前直播场次: 4 场
+# 北京时间: 2026/12/28 06:43:15
+# 当前直播场次: 5 场
 
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
 https://tymov2.a.kwimgs.com/upic/2026/08/15/09/BMjAyNjA4MTUwOTE2MzRfNDI0MDI5NTBfMjA1NjA5Mjg4OTg3XzFfMw==_b_B664d90218f70be73e07dd3cf02d473f1.mp4
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="意大利篮球甲级联赛" tvg-name="[03:30] 维罗纳 VS 威尼斯雷耶 (高清K)",[03:30] 维罗纳 VS 威尼斯雷耶 (高清K)
-https://hello.ooo0ooo.top/live/3950510.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[04:30] 黄蜂 VS 老鹰 (高清K)",[04:30] 黄蜂 VS 老鹰 (高清K)
-https://hello.ooo0ooo.top/live/3931881.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[04:30] 黄蜂 VS 老鹰 (高清B)",[04:30] 黄蜂 VS 老鹰 (高清B)
-https://pul-tenm.gkykp.com/live/hd-en-2-3931881.m3u8?txSecret=72591f5d2d0fe74e492f6b154cc9246b&txTime=6B3191E0
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[06:00] 步行者 VS 爵士 (高清K)",[06:00] 步行者 VS 爵士 (高清K)
-https://hello.ooo0ooo.top/live/3931882.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[06:00] 步行者 VS 爵士 (高清H)",[06:00] 步行者 VS 爵士 (高清H)
-https://hello.ooo0ooo.top/play/3931882.m3u8
-#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[06:00] 步行者 VS 爵士 (高清B)",[06:00] 步行者 VS 爵士 (高清B)
-https://pul-tenm.gkykp.com/live/hd-en-2-3931882.m3u8?txSecret=355ba6e9dc6c28cd588b0a0f30928668&txTime=6B3191E0
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[04:30] 雷霆 VS 火箭 (高清K)",[04:30] 雷霆 VS 火箭 (高清K)
+https://hello.ooo0ooo.top/live/3931888.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[04:30] 雷霆 VS 火箭 (高清H)",[04:30] 雷霆 VS 火箭 (高清H)
+https://hello.ooo0ooo.top/play/3931888.m3u8
+#EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="NBA" tvg-name="[04:30] 雷霆 VS 火箭 (高清B)",[04:30] 雷霆 VS 火箭 (高清B)
+https://pul-tenm.gkykp.com/live/hd-en-2-3931888.m3u8?txSecret=f70da382894083f0c7331f176720f1b7&txTime=6B32E5B8
