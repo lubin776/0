@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261227_035939
+TVBox 接口抓取报告  20261228_042933
 ==============================================================
 
 [幸福年年] okhttp/3.15
@@ -6,10 +6,10 @@ TVBox 接口抓取报告  20261227_035939
   文件: tvbox/幸福年年.json
   成功URL: http://150.158.52.248/tgyg/bbm.json
 
-[宝盒] okhttp/3.15
-  状态: JSON
-  文件: tvbox/宝盒.json
-  成功URL: http://宝盒接口.top
+[宝盒] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [饭太硬] okhttp/3.15
   状态: JSON
@@ -99,7 +99,7 @@ TVBox 接口抓取报告  20261227_035939
 [摸鱼] okhttp/3.15
   状态: JSON
   文件: tvbox/摸鱼.json
-  成功URL: http://我不是.摸鱼儿.top
+  成功URL: http://www.y456y.com
 
 [摸鱼2线] 
   状态: FAILED
@@ -136,10 +136,10 @@ TVBox 接口抓取报告  20261227_035939
   文件: tvbox/南风2线.json
   成功URL: https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json
 
-[潇洒] 
-  状态: FAILED
-  文件: None
-  成功URL: 
+[潇洒] okhttp/3.15
+  状态: JSON
+  文件: tvbox/潇洒.json
+  成功URL: https://9877.kstore.space/sun.json
 
 [潇洒5线] 
   状态: FAILED
@@ -166,10 +166,10 @@ TVBox 接口抓取报告  20261227_035939
   文件: tvbox/香雅情.json
   成功URL: https://play.iptv365.org/香雅情/api.json
 
-[老张] 
-  状态: FAILED
-  文件: None
-  成功URL: 
+[老张] okhttp/3.15
+  状态: JSON
+  文件: tvbox/老张.json
+  成功URL: https://zhangqun1818.serv00.net/zq/api.json
 
 [挺好] okhttp/3.15
   状态: JSON
@@ -211,10 +211,10 @@ TVBox 接口抓取报告  20261227_035939
   文件: tvbox/分享者.json
   成功URL: http://hucongrong.web3v.work/风水/fxz/fxz.json
 
-[传说] 
-  状态: FAILED
-  文件: None
-  成功URL: 
+[传说] okhttp/3.15
+  状态: TEXT
+  文件: tvbox/传说.json
+  成功URL: http://tjf1100.serv00.net
 
 [俊宇] okhttp/3.15
   状态: JSON
@@ -276,10 +276,10 @@ TVBox 接口抓取报告  20261227_035939
   文件: None
   成功URL: 
 
-[小虎斑] okhttp/3.15
-  状态: TEXT
-  文件: tvbox/小虎斑.json
-  成功URL: http://hb.小虎斑.site:25252/仅供测试
+[小虎斑] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [天神] okhttp/3.15
   状态: JSON
