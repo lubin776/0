@@ -611,7 +611,7 @@
       </div>
       <h1>裤佬<span>Github加速</span></h1>
     </div>
-    <p class="tagline">选择镜像 · 拼接加速 · 高速访问 GitHub</p>
+    <p class="tagline">选择镜像 · 拼接加速 · 高速访问 GitHub · 最后的2个镜像是反代，跨域代理，不局限于Github，任何被墙的都行</p>
 
     <!-- 彻底去掉默认值，连 value 都不给 -->
     <div class="input-block">
@@ -685,8 +685,10 @@
         'https://gh-proxy.org/',
         'https://gh-proxy.com/',
         'https://git.everyhub.top/',
+        'https://api.gitproxy.dev/',
         'https://axisnow.gh-proxy.org/',
-        'https://api.gitproxy.dev/'
+        'https://proxy.030101.xyz/',
+        'https://seep.eu.org/'
       ];
 
       const githubUrlInput = document.getElementById('githubUrlInput');
