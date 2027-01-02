@@ -3,22 +3,14 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football",NFL Network
 https://ppv.passwdwork.us.ci/?proxy=1&id=nfl-network
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5124b847da3aa0ae2f227fbf7dac42d4-thumbnail.jpg" group-title="American Football",USC Trojans at Ole Miss Rebels (04:45 ~ 08:45)
-https://ppv.passwdwork.us.ci/?proxy=1&id=cfb/2026-12-31/usc-miss
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b354291da918994380b5e3e35898d39c-thumbnail.jpg" group-title="American Football",Baylor Bears at Missouri Tigers (08:30 ~ 12:30)
-https://ppv.passwdwork.us.ci/?proxy=1&id=cfb/2026-12-31/bay-miz
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ee5dfed5167389888f0b7377f86f8f69-thumbnail.jpg" group-title="American Football",Baltimore Ravens at Cincinnati Bengals (09:15 ~ 13:15)
-https://ppv.passwdwork.us.ci/?proxy=1&id=nfl/2026-12-31/bal-cin
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/24d28c13d0036c05638047fe1b8d11c4-thumbnail.jpg" group-title="American Football",Iowa Hawkeyes at Notre Dame Fighting Irish (01:00 ~ 05:00)
-https://ppv.passwdwork.us.ci/?proxy=1&id=cfb/2027-01-01/iowa-nd
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f43e3b934b453ef75f19291ecf49a69b-thumbnail.jpg" group-title="American Football",BYU Cougars at Georgia Bulldogs (05:00 ~ 09:00)
 https://ppv.passwdwork.us.ci/?proxy=1&id=cfb/2027-01-01/byu-uga
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4f9c1ddf4e700d6164288550bb8c280e-thumbnail.jpg" group-title="American Football",Texas Longhorns at Wake Forest Demon Deacons (09:00 ~ 13:00)
-https://ppv.passwdwork.us.ci/?proxy=1&id=cfb/2027-01-01/tex-wake
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ffc1455e0f101cc276b11ffa07ea7013-thumbnail.jpg" group-title="American Football",Oklahoma Sooners at Wisconsin Badgers (01:00 ~ 05:00)
 https://ppv.passwdwork.us.ci/?proxy=1&id=cfb/2027-01-02/ou-wis
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e2138e2f0b81aa275e948f07305a0954-thumbnail.jpg" group-title="American Football",Memphis Tigers at Louisiana Tech Bulldogs (04:30 ~ 08:30)
 https://ppv.passwdwork.us.ci/?proxy=1&id=cfb/2027-01-02/mem-lt
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4f9c1ddf4e700d6164288550bb8c280e-thumbnail.jpg" group-title="American Football",Texas Longhorns at Wake Forest Demon Deacons (05:00 ~ 09:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cfb/2027-01-01/tex-wake
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0e287a15857fea3e7c9cf57a40038e70-thumbnail.jpg" group-title="American Football",Washington Commanders at Jacksonville Jaguars (05:30 ~ 09:30)
 https://ppv.passwdwork.us.ci/?proxy=1&id=nfl/2027-01-02/wsh-jax
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/50700850de9b6352ae1f83a53948fe82-thumbnail.jpg" group-title="American Football",Ohio Bobcats at North Dakota State Bison (05:30 ~ 09:30)
@@ -55,20 +47,6 @@ https://ppv.passwdwork.us.ci/?proxy=1&id=nfl/2027-01-03/den-ne
 https://ppv.passwdwork.us.ci/?proxy=1&id=nfl/2027-01-04/hou-gb
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",Fox Footy
 https://ppv.passwdwork.us.ci/?proxy=1&id=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1647eea0d9fb22cf04c96ee88d07f215-thumbnail.jpg" group-title="Basketball",Denver Nuggets vs. Minnesota Timberwolves (05:00 ~ 08:00)
-https://ppv.passwdwork.us.ci/?proxy=1&id=nba/2026-12-31/den-min
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ab28692d12509ff8fe4523b0ce516f7a-thumbnail.jpg" group-title="Basketball",Brooklyn Nets vs. Sacramento Kings (07:00 ~ 10:00)
-https://ppv.passwdwork.us.ci/?proxy=1&id=nba/2026-12-31/bkn-sac
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6c3ac49157a0751a52c7110b0f4a79bd-thumbnail.jpg" group-title="Basketball",UConn Huskies at Butler Bulldogs (08:00 ~ 11:00)
-https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2026-12-31/conn-btlr
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ee8c170abe547f6de54dd03fbba20ba0-thumbnail.jpg" group-title="Basketball",Los Angeles Lakers vs. New Orleans Pelicans (09:00 ~ 12:00)
-https://ppv.passwdwork.us.ci/?proxy=1&id=nba/2026-12-31/lal-no
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9754b3e36138c919a7cb9c182e3bb87d-thumbnail.jpg" group-title="Basketball",Miami Heat vs. Oklahoma City Thunder (09:00 ~ 12:00)
-https://ppv.passwdwork.us.ci/?proxy=1&id=nba/2026-12-31/mia-okc
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/60888975143fbd3598471c596f56227f-thumbnail.jpg" group-title="Basketball",New York Knicks vs. Phoenix Suns (10:00 ~ 13:00)
-https://ppv.passwdwork.us.ci/?proxy=1&id=nba/2026-12-31/ny-phx
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/00e4a1fdb33e17fe50bb47b2b6ebfdfb-thumbnail.jpg" group-title="Basketball",Tasmania JackJumpers vs. Perth Wildcats (16:30 ~ 19:30)
-https://ppv.passwdwork.us.ci/?proxy=1&id=nbl/2027-01-01/tas-per
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ebcfd8add79614db7a7421cf8a3567d1-thumbnail.jpg" group-title="Basketball",San Antonio Spurs vs. Washington Wizards (06:00 ~ 09:00)
 https://ppv.passwdwork.us.ci/?proxy=1&id=nba/2027-01-01/sa-wsh
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5a1989b847f4d7a9161e93d7d94c2e6c-thumbnail.jpg" group-title="Basketball",Orlando Magic vs. Detroit Pistons (08:30 ~ 11:30)
@@ -85,22 +63,72 @@ https://ppv.passwdwork.us.ci/?proxy=1&id=nba/2027-01-01/bos-utah
 https://ppv.passwdwork.us.ci/?proxy=1&id=nbl/2027-01-02/hwk-cns
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/42d7a36ab190da9b6fb854fb7c8050ff-thumbnail.jpg" group-title="Basketball",Adelaide 36ers vs. South East Melbourne Phoenix (16:30 ~ 19:30)
 https://ppv.passwdwork.us.ci/?proxy=1&id=nbl/2027-01-02/adl-pnx
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/31012e8301578d00b580f4ddb5a22ae9-thumbnail.jpg" group-title="Basketball",Arizona Wildcats at Iowa State Cyclones (01:00 ~ 04:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2027-01-02/ariz-isu
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/97620a31793a0e5f5177a5d4c8b6f50f-thumbnail.jpg" group-title="Basketball",Texas Tech Red Raiders at Cincinnati Bearcats (01:00 ~ 04:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2027-01-02/ttu-cin
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a3f7a7908881877a32ce19e4ac7c92aa-thumbnail.jpg" group-title="Basketball",Cleveland Cavaliers vs. Charlotte Hornets (02:00 ~ 05:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=nba/2027-01-02/cle-cha
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/624c66ff49710e788d960bcb8195980c-thumbnail.jpg" group-title="Basketball",Georgia Bulldogs at Ole Miss Rebels (02:00 ~ 05:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2027-01-02/uga-miss
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ef6dfcd6b97b0c0ff9fde080005fd566-thumbnail.jpg" group-title="Basketball",West Virginia Mountaineers at Kansas Jayhawks (02:30 ~ 05:30)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2027-01-02/wvu-ku
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/345fe3aa272ce68b3f499c982172ee94-thumbnail.jpg" group-title="Basketball",USC Trojans at Indiana Hoosiers (03:00 ~ 06:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2027-01-02/usc-iu
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a58a2d54365a079b28fcb8be1b606156-thumbnail.jpg" group-title="Basketball",Miami Hurricanes at Pittsburgh Panthers (03:00 ~ 06:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2027-01-02/mia-pitt
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a96adaf24c5e5b497b8dfb36ddeed216-thumbnail.jpg" group-title="Basketball",California Golden Bears at Duke Blue Devils (03:15 ~ 06:15)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2027-01-02/cal-duke
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/bdf879672fbd407e0c87e777e6e64510-thumbnail.jpg" group-title="Basketball",South Carolina Gamecocks at LSU Tigers (04:30 ~ 07:30)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2027-01-02/sc-lsu
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b2b05e430ebd85f128f40892783a0727-thumbnail.jpg" group-title="Basketball",Michigan State Spartans at Nebraska Cornhuskers (04:45 ~ 07:45)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2027-01-02/msu-neb
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a6351e248a7ed300ad544619cc1c2cea-thumbnail.jpg" group-title="Basketball",Kentucky Wildcats at Oklahoma Sooners (05:00 ~ 08:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2027-01-02/uk-ou
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/87207f1512dcf76e0a5d427e913e0fd2-thumbnail.jpg" group-title="Basketball",New York Knicks vs. Denver Nuggets (06:00 ~ 09:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=nba/2027-01-02/ny-den
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0a376334c06aed1a15b1c160b75c16a9-thumbnail.jpg" group-title="Basketball",Florida Gators at Texas Longhorns (07:00 ~ 10:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2027-01-02/fla-tex
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7466008bbbe61a97efa664c82c547870-thumbnail.jpg" group-title="Basketball",SMU Mustangs at Virginia Cavaliers (07:00 ~ 10:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2027-01-02/smu-uva
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cc7223ccbfe59ce0010e7bfd6c724325-thumbnail.jpg" group-title="Basketball",UCLA Bruins at Maryland Terrapins (07:00 ~ 10:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2027-01-02/ucla-md
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f0c0b35ddaa1aa961adb05593336956d-thumbnail.jpg" group-title="Basketball",Minnesota Timberwolves vs. Indiana Pacers (08:00 ~ 11:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=nba/2027-01-02/min-ind
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dfff35a2a7f6e37d7f6347ca914df8cd-thumbnail.jpg" group-title="Basketball",Miami Heat vs. New Orleans Pelicans (08:00 ~ 11:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=nba/2027-01-02/mia-no
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/25be88ffdb612813db912ed80468ce5b-thumbnail.jpg" group-title="Basketball",Dallas Mavericks vs. Atlanta Hawks (08:30 ~ 11:30)
+https://ppv.passwdwork.us.ci/?proxy=1&id=nba/2027-01-02/dal-atl
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c15975c8e1109c525346f2f665f514bd-thumbnail.jpg" group-title="Basketball",Los Angeles Lakers vs. Chicago Bulls (09:00 ~ 12:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=nba/2027-01-02/lal-chi
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0afad4bdbb154cce2df710ba49a0bff6-thumbnail.jpg" group-title="Basketball",Utah Jazz vs. Oklahoma City Thunder (09:00 ~ 12:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=nba/2027-01-02/utah-okc
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/361bb8822e5564c9ac216d455a081990-thumbnail.jpg" group-title="Basketball",Illinois Fighting Illini at Wisconsin Badgers (09:00 ~ 12:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2027-01-02/ill-wis
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/80910b22aff01fb466f22124c33bfe39-thumbnail.jpg" group-title="Basketball",TCU Horned Frogs at Houston Cougars (09:00 ~ 12:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2027-01-02/tcu-hou
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f6b737897457ab2991f4551355515447-thumbnail.jpg" group-title="Basketball",Vanderbilt Commodores at Tennessee Volunteers (09:00 ~ 12:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2027-01-02/van-tenn
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/400f1305eba20b168be73963d42743c3-thumbnail.jpg" group-title="Basketball",Brooklyn Nets vs. Golden State Warriors (09:30 ~ 12:30)
+https://ppv.passwdwork.us.ci/?proxy=1&id=nba/2027-01-02/bkn-gs
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/349477c5cbc3abb0ea724e22f69bdb4b-thumbnail.jpg" group-title="Basketball",Auburn Tigers at Texas A&M Aggies (09:30 ~ 12:30)
+https://ppv.passwdwork.us.ci/?proxy=1&id=cbb/2027-01-02/aub-tam
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/930aa102b79e1f08504276eb74283f03-thumbnail.jpg" group-title="Basketball",Sacramento Kings vs. Phoenix Suns (10:00 ~ 13:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=nba/2027-01-02/sac-phx
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/25d6a206ef6b452bbcdfb9b81bd43ef4-thumbnail.jpg" group-title="Basketball",Boston Celtics vs. Portland Trail Blazers (11:00 ~ 14:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=nba/2027-01-02/bos-por
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/55fe029b9e66127b3f5a262a491548c4-thumbnail.jpg" group-title="Basketball",New Zealand Breakers vs. Perth Wildcats (12:00 ~ 15:00)
 https://ppv.passwdwork.us.ci/?proxy=1&id=nbl/2027-01-03/nzl-per
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="Cricket",Willow
 https://ppv.passwdwork.us.ci/?proxy=1&id=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",Fox Cricket
 https://ppv.passwdwork.us.ci/?proxy=1&id=247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",2026/27 World Championships | Day 18 - Afternoon Session (20:30 ~ 01:30)
-https://ppv.passwdwork.us.ci/?proxy=1&id=darts/2027-01-01/world-championships-day-18-afternoon-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",2026/27 World Championships | Day 18 - Evening Session (03:00 ~ 08:00)
 https://ppv.passwdwork.us.ci/?proxy=1&id=darts/2027-01-01/world-championships-day-18-evening-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",2026/27 World Championships | Day 19 - Evening Session (03:00 ~ 08:00)
 https://ppv.passwdwork.us.ci/?proxy=1&id=darts/2027-01-02/world-championships-day-19-evening-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",2026/27 World Championships | Day 20 - Evening Session (03:00 ~ 08:00)
 https://ppv.passwdwork.us.ci/?proxy=1&id=darts/2027-01-03/world-championships-day-20-evening-session
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d9af1da0e92b0d310cfe90170d84f344-thumbnail.jpg" group-title="Football",Leeds United vs. Everton (04:00 ~ 06:30)
-https://ppv.passwdwork.us.ci/?proxy=1&id=pl/2027-01-01/lee-eve
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f62b7161830d98d41494ac067340663d-thumbnail.jpg" group-title="Football",Cagliari vs. Genoa (19:30 ~ 22:00)
 https://ppv.passwdwork.us.ci/?proxy=1&id=seriea/2027-01-02/cag-gen
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ca4677b2222c00984458d7ee87890149-thumbnail.jpg" group-title="Football",Brighton & Hove Albion vs. Manchester United (20:30 ~ 23:00)
@@ -179,24 +207,16 @@ https://ppv.passwdwork.us.ci/?proxy=1&id=laliga/2027-01-03/cel-dep
 https://ppv.passwdwork.us.ci/?proxy=1&id=laliga/2027-01-04/bet-ala
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 https://ppv.passwdwork.us.ci/?proxy=1&id=nhl-network-29780
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1ee170eaaf03ab9ad031e8d96b861793-thumbnail.jpg" group-title="Ice Hockey",Colorado Avalanche vs. Utah Mammoth (07:00 ~ 10:00)
-https://ppv.passwdwork.us.ci/?proxy=1&id=nhl/2026-12-31/col-uta
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cd98c91bba69f58f7457d4b13b213c80-thumbnail.jpg" group-title="Ice Hockey",Czechia vs. Canada (07:00 ~ 09:30)
-https://ppv.passwdwork.us.ci/?proxy=1&id=iihf-world-juniors/2026-12-31/cze-can
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3da1c82f1a99c542bbe3f6b4c621eb98-thumbnail.jpg" group-title="Ice Hockey",Winnipeg Jets vs. Calgary Flames (09:00 ~ 12:00)
-https://ppv.passwdwork.us.ci/?proxy=1&id=nhl/2026-12-31/wpg-cgy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/741c0b680e1b01abe4ff62efd68363cc-thumbnail.jpg" group-title="Ice Hockey",United States vs. Sweden (09:30 ~ 12:00)
-https://ppv.passwdwork.us.ci/?proxy=1&id=iihf-world-juniors/2026-12-31/usa-swe
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3395a9102f3057e3432a1f79bcdc2e1f-thumbnail.jpg" group-title="Ice Hockey",New York Rangers vs. Dallas Stars (10:00 ~ 13:00)
-https://ppv.passwdwork.us.ci/?proxy=1&id=nhl/2026-12-31/nyr-dal
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg" group-title="Miscellaneous",Kill Tony LIVE New Year's Eve 2026 (09:00 ~ 15:00)
-https://ppv.passwdwork.us.ci/?proxy=1&id=kill-tony-live-new-years-eve-2026-33049
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7ede86cb6cd82197ab87c1af51d66fe5-thumbnail.jpg" group-title="Ice Hockey",New Jersey Devils vs. Anaheim Ducks (05:00 ~ 08:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=nhl/2027-01-01/nj-ana
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/18866640b1591543dc09fdeb68c54d05-thumbnail.jpg" group-title="Ice Hockey",Philadelphia Flyers vs. San Jose Sharks (05:00 ~ 08:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=nhl/2027-01-01/phi-sj
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c4674e95def9951303bfa6aba467b046-thumbnail.jpg" group-title="Ice Hockey",Minnesota Wild vs. Pittsburgh Penguins (07:00 ~ 10:00)
+https://ppv.passwdwork.us.ci/?proxy=1&id=nhl/2027-01-01/min-pit
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ec4933f4ae6363e151dfe5c75ad24e3-thumbnail.jpg" group-title="Rugby",Fox League
 https://ppv.passwdwork.us.ci/?proxy=1&id=247-fox-league
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cdab425a6142f35617238cfe7a753d18-thumbnail.jpg" group-title="Tennis",Tennis Channel (08:01 ~ 11:01)
 https://ppv.passwdwork.us.ci/?proxy=1&id=tennis-channel
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/78f581ee61589a76f6bcdeb095f95c12-thumbnail.jpg" group-title="Wrestling",TNA Impact (10:00 ~ 13:00)
-https://ppv.passwdwork.us.ci/?proxy=1&id=tna/2026-12-31
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" group-title="Wrestling",WWE Friday Night Smackdown (09:00 ~ 12:00)
 https://ppv.passwdwork.us.ci/?proxy=1&id=wwe/2027-01-01
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6e29b1bb679dd5133c85bbaadc2c4b13-thumbnail.jpg" group-title="Wrestling",AEW Saturday Night Collision (09:00 ~ 12:00)
